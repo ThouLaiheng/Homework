@@ -1,0 +1,72 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #eee;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.wrapImage {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: #f0f2f5;
+  border-radius: 8px;
+  padding: 10px 0;
+}
+
+.image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  border: 2px solid #3b82f6;
+}
+
+.userName {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.email {
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.infoWrap {
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.85rem;
+  color: #444;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+}
